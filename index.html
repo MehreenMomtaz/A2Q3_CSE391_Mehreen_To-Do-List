@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page">
+        <header class="header">
+            <div class="top-decor">&#10023; &#9825; &#10023;</div>
+            <h1>To-Do List</h1>
+            <p>Add, track, complete and delete your tasks.</p>
+            <div class="small-line">&#9472;&#9472; &#9825; &#9472;&#9472;</div>
+        </header>
+
+        <section class="diary-board">
+            <form class="task-form" id="taskForm">
+                <div class="input-box">
+                    <span class="pen-symbol">&#9998;</span>
+                    <input type="text" id="taskInput" placeholder="Write your task..." autocomplete="off">
+                </div>
+                <button type="submit" id="addTaskBtn">Add Task &#10024;</button>
+            </form>
+
+            <p id="messageBox" class="message-box"></p>
+
+            <section class="stats-panel" aria-label="Task summary">
+                <div class="stat-card stat-total">
+                    <span class="stat-icon">&#9638;</span>
+                    <span class="stat-label">Total Tasks</span>
+                    <strong id="totalCount">0</strong>
+                </div>
+                <div class="stat-card stat-completed">
+                    <span class="stat-icon">&#10003;</span>
+                    <span class="stat-label">Completed</span>
+                    <strong id="completedCount">0</strong>
+                </div>
+                <div class="stat-card stat-pending">
+                    <span class="stat-icon">&#9719;</span>
+                    <span class="stat-label">Pending</span>
+                    <strong id="pendingCount">0</strong>
+                </div>
+            </section>
+
+            <div class="section-heading">
+                <span></span>
+                <h2>My Task Diary</h2>
+                <span></span>
+            </div>
+
+            <ul id="taskList" class="task-list"></ul>
+
+            <div class="save-note">
+                &#9825; Tasks are saved automatically using <strong>localStorage</strong>. &#10024;
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
